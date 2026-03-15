@@ -1,0 +1,7 @@
+/research
+
+# MCP configuration file (local)
+.mcp.json
+
+# Claude IDE integration settings
+/.claude
